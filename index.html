@@ -1,0 +1,390 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smitha Vogilishetty | Portfolio</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0b1120;
+    color: #f5f5f5;
+    line-height: 1.7;
+}
+
+header {
+    background: #111a2e;
+    padding: 20px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 1px solid #263653;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+    color: #a9b7ff;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a9b7ff;
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg,#0b1120,#172747);
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin: 15px 0;
+}
+
+.hero h1 span {
+    color: #a9b7ff;
+}
+
+.hero p {
+    color: #bdc8dd;
+    max-width: 650px;
+    font-size: 17px;
+}
+
+.subtitle {
+    color: #a9b7ff;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 24px;
+    background: #a9b7ff;
+    color: #10172a;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: white;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 1px solid #a9b7ff;
+    color: #a9b7ff;
+    margin-left: 10px;
+}
+
+h2 {
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+h2 span {
+    color: #a9b7ff;
+}
+
+.about, .education, .skills, .projects,
+.certifications, .contact {
+    background: #0e1729;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
+    gap: 22px;
+}
+
+.card {
+    background: #17243c;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #293b5d;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #a9b7ff;
+}
+
+.card h3 {
+    color: #a9b7ff;
+    margin-bottom: 12px;
+}
+
+.card p, .card li {
+    color: #c0c9d9;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.skill {
+    display: inline-block;
+    background: #243453;
+    color: #dce3ff;
+    padding: 9px 17px;
+    margin: 7px;
+    border-radius: 5px;
+}
+
+.project-title {
+    font-size: 20px;
+}
+
+.contact a {
+    color: #a9b7ff;
+    text-decoration: none;
+}
+
+footer {
+    background: #111a2e;
+    padding: 25px;
+    text-align: center;
+    color: #aebbd1;
+}
+
+@media(max-width:750px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav a {
+        margin: 5px;
+        font-size: 12px;
+    }
+    .hero h1 {
+        font-size: 38px;
+    }
+    section {
+        padding: 55px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">Smitha.</div>
+<div>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#certifications">Certifications</a>
+<a href="#contact">Contact</a>
+</div>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div>
+<div class="subtitle">Welcome to my portfolio</div>
+
+<h1>Hi, I'm <span>Smitha<br>Vogilishetty</span></h1>
+
+<p>
+Computer Science and Engineering student with an interest
+in Data Analytics, Python, Machine Learning, HTML&CSS.Passionate about learning new
+technologies and developing practical solutions.
+</p>
+
+<a href="#projects" class="btn">Explore My Work</a>
+<a href="#contact" class="btn btn-outline">Contact Me</a>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="subtitle">Discover More</div>
+<h2>About <span>Me</span></h2>
+
+<p>
+I am a B.Tech Computer Science and Engineering student
+at Vaagdevi Engineering College, expected to graduate
+in 2027. I have developed knowledge in Python, Data
+Analytics, Machine Learning and Web Development through
+academic projects, certifications and practical learning.
+
+I am seeking an entry-level opportunity where I can
+apply my technical knowledge, strengthen my skills and
+contribute to organizational success.
+</p>
+</section>
+
+<section class="education" id="education">
+<div class="subtitle">My Academic Journey</div>
+<h2>My <span>Education</span></h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3>B.Tech - CSE</h3>
+<p>Vaagdevi Engineering College</p>
+<p>2023 - 2027</p>
+<p>8.0 CGPA</p>
+</div>
+
+<div class="card">
+<h3>Intermediate</h3>
+<p>Dhruva Junior Girls College</p>
+<p>2021 - 2023</p>
+<p>88%</p>
+</div>
+
+<div class="card">
+<h3>SSC</h3>
+<p>St. Amen High School</p>
+<p>2021</p>
+<p>10 CGPA</p>
+</div>
+
+</div>
+</section>
+
+<section class="skills" id="skills">
+<div class="subtitle">What I Know</div>
+<h2>Technical <span>Skills</span></h2>
+
+<div class="card">
+<span class="skill">Python</span>
+<span class="skill">Tableau</span>
+<span class="skill">Power BI</span>
+<span class="skill">Microsoft Excel</span>
+<span class="skill">SQL - Basics</span>
+<span class="skill">HTML&CSS - Basics</span>
+<span class="skill">Machine Learning</span>
+</div>
+</section>
+
+<section class="projects" id="projects">
+<div class="subtitle">My Academic Work</div>
+<h2>Featured <span>Projects</span></h2>
+
+<div class="card-container">
+
+<div class="card">
+<h3 class="project-title">
+Lifestyle Impact Assessment of Fast-Food Consumption Patterns
+</h3>
+<p>
+Developed a Python-based predictive analytics system
+to analyse dietary and lifestyle patterns and assess
+their impact on health outcomes. Performed data
+preprocessing, exploratory data analysis and
+visualization. Implemented classification algorithms
+and a Stacking Ensemble model to predict health categories.
+</p>
+<br>
+<strong>Technologies:</strong>
+<p>Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn</p>
+</div>
+
+<div class="card">
+<h3 class="project-title">
+Cross-Cultural Labour Market Demand Analytics and
+Hierarchical Job Domain Mapping
+</h3>
+<p>
+Developed an NLP-based system to analyse recruitment
+data and job postings, classify job domains and predict
+career levels. Used text preprocessing, CamemBERT-based
+feature extraction and a Greedy Tree model for
+automated job classification.
+</p>
+<br>
+<strong>Technologies:</strong>
+<p>Python, NLP, CamemBERT, Greedy Tree, GPC, MNB,
+KNN, Tkinter, LMDB</p>
+</div>
+
+</div>
+</section>
+
+<section class="certifications" id="certifications">
+<div class="subtitle">Continuous Learning</div>
+<h2>Certifications & <span>Workshops</span></h2>
+
+<div class="card">
+<ul>
+<li>Web Development Internship - Internpe</li>
+<li>Deloitte Data Analytics Job Simulation</li>
+<li>Data Analytics Essentials - Cisco Networking Academy</li>
+<li>Python 101 for Data Science - IBM</li>
+<li>Data Visualisation - Tata through Forage</li>
+<li>AI and ML Workshop - IBM</li>
+<li>Smart India Hackathon 2024</li>
+<li>Web Development Workshop - Eswecha</li>
+</ul>
+</div>
+<section class="contact" id="contact">
+    <div class="subtitle">Get In Touch</div>
+    <h2>Contact <span>Me</span></h2>
+
+    <div class="card">
+        <p><strong>Email:</strong>
+            <a href="mailto:vogilishettysmitha@gmail.com">
+                vogilishettysmitha@gmail.com
+            </a>
+        </p>
+
+        <p><strong>Phone:</strong>
+            <a href="tel:+919000935671">
+                +91 90009 35671
+            </a>
+        </p>
+
+        <p><strong>Location:</strong>
+            Warangal, Telangana, India
+        </p>
+     <a href="https://www.linkedin.com/in/vogilishetty-smitha-2b380534a/"
+      target="_blank"
+      rel="noopener noreferrer">
+          Visit My LinkedIn Profile
+      </a>           
+    </p>
+    </div>
+</section>
+<footer>
+<p>© 2026 Smitha Vogilishetty. All Rights Reserved.</p>
+<p>Personal Portfolio Website</p>
+</footer>
+
+</body>
+</html>

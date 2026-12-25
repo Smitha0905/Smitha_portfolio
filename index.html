@@ -5,208 +5,252 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Smitha Vogilishetty | Portfolio</title>
+
 <style>
-.contact-buttons {
-    display: flex;
-    gap: 15px;
-    flex-wrap: wrap;
-    margin-top: 18px;
-}
-
-.contact-btn {
-    display: inline-block;
-    padding: 12px 22px;
-    background: #8298ff;
-    color: #101a30;
-    text-decoration: none;
-    border-radius: 8px;
-    font-weight: 600;
-}
-
-.contact-btn:hover {
-    background: #aab8ff;
-    transform: translateY(-3px);
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background: #0b1120;
-    color: #f5f5f5;
+    background: #0b1220;
+    color: white;
     line-height: 1.7;
 }
 
+html {
+    scroll-padding-top: 90px;
+}
+
 header {
-    background: #111a2e;
-    padding: 20px 8%;
+    background: #0b1220;
+    padding: 20px 6%;
     position: sticky;
     top: 0;
     z-index: 100;
-    border-bottom: 1px solid #263653;
+    border-bottom: 1px solid #252d40;
 }
 
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    flex-wrap: wrap;
 }
 
 .logo {
-    font-size: 25px;
+    font-size: 28px;
     font-weight: bold;
-    color: #a9b7ff;
+    color: #9860f5;
 }
 
-nav a {
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 22px;
+}
+
+nav ul a {
     color: white;
     text-decoration: none;
-    margin-left: 22px;
-    font-size: 14px;
+    font-weight: bold;
 }
 
-nav a:hover {
-    color: #a9b7ff;
+nav ul a:hover {
+    color: #9860f5;
 }
 
 section {
-    padding: 85px 10%;
+    padding: 85px 8%;
 }
 
 .hero {
-    min-height: 85vh;
+    min-height: 650px;
     display: flex;
+    justify-content: space-between;
     align-items: center;
-    background: linear-gradient(120deg,#0b1120,#172747);
+    gap: 50px;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h4 {
+    color: #9860f5;
+    font-size: 22px;
 }
 
 .hero h1 {
-    font-size: 55px;
+    font-size: clamp(38px, 6vw, 65px);
     margin: 15px 0;
+    line-height: 1.15;
 }
 
-.hero h1 span {
-    color: #a9b7ff;
+.hero h2 {
+    color: #a77bff;
+    margin-bottom: 20px;
 }
 
 .hero p {
-    color: #bdc8dd;
-    max-width: 650px;
+    color: #c3ccdc;
     font-size: 17px;
 }
 
-.subtitle {
-    color: #a9b7ff;
-    text-transform: uppercase;
-    letter-spacing: 3px;
-    font-size: 13px;
+.profile {
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    border: 7px solid #9860f5;
+    background: linear-gradient(135deg, #27344d, #111a2b);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 100px;
+    color: #c6aaff;
+    flex-shrink: 0;
 }
 
 .btn {
     display: inline-block;
-    margin-top: 25px;
-    padding: 12px 24px;
-    background: #a9b7ff;
-    color: #10172a;
-    border-radius: 7px;
+    padding: 12px 22px;
+    margin: 20px 10px 0 0;
+    border: 2px solid #9860f5;
+    border-radius: 12px;
+    color: white;
     text-decoration: none;
     font-weight: bold;
 }
 
+.btn.primary {
+    background: #9860f5;
+}
+
 .btn:hover {
-    background: white;
+    background: #9860f5;
 }
 
-.btn-outline {
-    background: transparent;
-    border: 1px solid #a9b7ff;
-    color: #a9b7ff;
-    margin-left: 10px;
+.socials {
+    margin-top: 25px;
 }
 
-h2 {
-    font-size: 32px;
-    margin-bottom: 30px;
+.socials a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
 }
 
-h2 span {
-    color: #a9b7ff;
+.title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 15px;
 }
 
-.about, .education, .skills, .projects,
-.certifications, .contact {
-    background: #0e1729;
+.title span {
+    color: #9860f5;
 }
 
-.card-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(240px,1fr));
-    gap: 22px;
+.subtitle {
+    text-align: center;
+    color: #b9c4d6;
+    margin-bottom: 35px;
 }
 
 .card {
-    background: #17243c;
+    background: #142139;
     padding: 25px;
-    border-radius: 12px;
-    border: 1px solid #293b5d;
-    transition: 0.3s;
-}
-
-.card:hover {
-    transform: translateY(-5px);
-    border-color: #a9b7ff;
+    border-radius: 15px;
+    border: 1px solid #29364d;
+    margin-bottom: 20px;
 }
 
 .card h3 {
-    color: #a9b7ff;
-    margin-bottom: 12px;
+    color: #b58aff;
+    margin-bottom: 10px;
 }
 
-.card p, .card li {
-    color: #c0c9d9;
+.card p {
+    color: #c3ccdc;
 }
 
-ul {
-    padding-left: 20px;
+.grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .skill {
-    display: inline-block;
-    background: #243453;
-    color: #dce3ff;
-    padding: 9px 17px;
-    margin: 7px;
-    border-radius: 5px;
-}
-
-.project-title {
-    font-size: 20px;
-}
-
-.contact a {
-    color: #a9b7ff;
-    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    background: #1d2940;
+    border: 1px solid #9860f5;
 }
 
 footer {
-    background: #111a2e;
-    padding: 25px;
     text-align: center;
-    color: #aebbd1;
+    padding: 25px;
+    border-top: 1px solid #29364d;
+    color: #b9c4d6;
 }
 
-@media(max-width:750px) {
+@media(max-width: 850px) {
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 55px;
+    }
+
+    .profile {
+        width: 230px;
+        height: 230px;
+        font-size: 75px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 15px 4%;
+    }
+
     nav {
-        flex-direction: column;
+        justify-content: center;
         gap: 15px;
     }
-    nav a {
-        margin: 5px;
-        font-size: 12px;
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
     }
-    .hero h1 {
-        font-size: 38px;
+
+    nav ul a {
+        font-size: 13px;
     }
+
     section {
-        padding: 55px 7%;
+        padding: 60px 5%;
+    }
+
+    .title {
+        font-size: 29px;
     }
 }
 </style>
@@ -216,57 +260,218 @@ footer {
 
 <header>
 <nav>
-<div class="logo">Smitha.</div>
-<div>
-<a href="#home">Home</a>
-<a href="#about">About</a>
-<a href="#skills">Skills</a>
-<a href="#projects">Projects</a>
-<a href="#certifications">Certifications</a>
-<a href="#contact">Contact</a>
-</div>
+    <div class="logo">Smitha.</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
 </nav>
 </header>
 
-<section class="hero" id="home">
-<div>
-<div class="subtitle">Welcome to my portfolio</div>
+<!-- HOME -->
 
-<h1>Hi, I'm <span>Smitha<br>Vogilishetty</span></h1>
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h4>Hello, I'm</h4>
+
+<h1>Smitha Vogilishetty</h1>
+
+<h2>Computer Science & Engineering Student</h2>
 
 <p>
-Computer Science and Engineering student with an interest
-in Data Analytics, Python, Machine Learning, HTML&CSS.Passionate about learning new
+I am a B.Tech Computer Science and Engineering student
+interested in Data Analytics, Python, Machine Learning
+and Web Development. Passionate about learning new
 technologies and developing practical solutions.
 </p>
 
-<a href="#projects" class="btn">Explore My Work</a>
-<a href="#contact" class="btn btn-outline">Contact Me</a>
+<a href="#projects" class="btn primary">View Projects</a>
+
+<a href="SMITHA.Resume.pdf"
+target="_blank" class="btn">View Resume</a>
+
+<a href="SMITHA.Resume.pdf"
+download class="btn">Download Resume</a>
+
+<div class="socials">
+
+<a href="https://github.com/smitha0905"
+target="_blank">GitHub</a>
+
+<a href="https://www.linkedin.com/in/vogilishetty-smitha-2b380534a/"
+target="_blank">LinkedIn</a>
+
+<a href="mailto:vogilishettysmitha@gmail.com">
+Email
+</a>
+
 </div>
+</div>
+
+<div class="profile">
+S
+</div>
+
 </section>
 
-<section class="about" id="about">
-<div class="subtitle">Discover More</div>
-<h2>About <span>Me</span></h2>
+<!-- ABOUT -->
+
+<section id="about">
+
+<h2 class="title">About <span>Me</span></h2>
+
+<p class="subtitle">Discover More About Me</p>
+
+<div class="card">
 
 <p>
 I am a B.Tech Computer Science and Engineering student
 at Vaagdevi Engineering College, expected to graduate
-in 2027. I have developed knowledge in Python, Data
-Analytics, Machine Learning and Web Development through
-academic projects, certifications and practical learning.
+in 2027.
+
+I have developed knowledge in Python, Data Analytics,
+Machine Learning and Web Development through academic
+projects, certifications and practical learning.
 
 I am seeking an entry-level opportunity where I can
-apply my technical knowledge, strengthen my skills and
-contribute to organizational success.
+apply my technical knowledge, strengthen my skills
+and contribute to organizational success.
 </p>
+
+</div>
 </section>
 
-<section class="education" id="education">
-<div class="subtitle">My Academic Journey</div>
-<h2>My <span>Education</span></h2>
+<!-- SKILLS -->
 
-<div class="card-container">
+<section id="skills">
+
+<h2 class="title">Technical <span>Skills</span></h2>
+
+<p class="subtitle">What I Know</p>
+
+<div class="skills">
+
+<span class="skill">Python</span>
+<span class="skill">Tableau</span>
+<span class="skill">Power BI</span>
+<span class="skill">Microsoft Excel</span>
+<span class="skill">SQL - Basics</span>
+<span class="skill">HTML & CSS- Basics</span>
+<span class="skill">Machine Learning</span>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+<h2 class="title">Featured <span>Projects</span></h2>
+
+<p class="subtitle">My Academic Work</p>
+
+<div class="grid">
+
+<div class="card">
+
+<h3>
+Lifestyle Impact Assessment of Fast-Food Consumption Patterns
+</h3>
+
+<p>
+Developed a Python-based predictive analytics system
+to analyse dietary and lifestyle patterns and assess
+their impact on health outcomes.
+
+Performed data preprocessing, exploratory data analysis
+and visualization. Implemented classification algorithms
+and a Stacking Ensemble model to predict health categories.
+</p>
+
+<br>
+
+<p>
+<strong>Technologies:</strong>
+Python, Pandas, NumPy, Scikit-learn,
+Matplotlib, Seaborn
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+Cross-Cultural Labour Market Demand Analytics and
+Hierarchical Job Domain Mapping
+</h3>
+
+<p>
+Developed an NLP-based system to analyse recruitment
+data and job postings, classify job domains and predict
+career levels.
+
+Used text preprocessing, CamemBERT-based feature
+extraction and a Greedy Tree model for automated
+job classification.
+</p>
+
+<br>
+
+<p>
+<strong>Technologies:</strong>
+Python, NLP, CamemBERT, Greedy Tree,
+GPC, MNB, KNN, Tkinter, LMDB
+</p>
+
+</div>
+
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+
+<section id="experience">
+
+<h2 class="title">My <span>Experience</span></h2>
+
+<p class="subtitle">Internships and Practical Learning</p>
+
+<div class="card">
+
+<h3>Web Development Internship</h3>
+
+<p>Internpe</p>
+
+</div>
+
+<div class="card">
+
+<h3>Deloitte Data Analytics Job Simulation</h3>
+
+<p>Forage</p>
+
+</div>
+
+</section>
+
+<!-- EDUCATION -->
+
+<section id="education">
+
+<h2 class="title">My <span>Education</span></h2>
+
+<p class="subtitle">My Academic Journey</p>
+
+<div class="grid">
 
 <div class="card">
 <h3>B.Tech - CSE</h3>
@@ -292,120 +497,74 @@ contribute to organizational success.
 </div>
 </section>
 
-<section class="skills" id="skills">
-<div class="subtitle">What I Know</div>
-<h2>Technical <span>Skills</span></h2>
+<!-- ACHIEVEMENTS -->
+
+<section id="achievements">
+
+<h2 class="title">
+Achievements & <span>Certifications</span>
+</h2>
+
+<p class="subtitle">Continuous Learning</p>
 
 <div class="card">
-<span class="skill">Python</span>
-<span class="skill">Tableau</span>
-<span class="skill">Power BI</span>
-<span class="skill">Microsoft Excel</span>
-<span class="skill">SQL - Basics</span>
-<span class="skill">HTML&CSS - Basics</span>
-<span class="skill">Machine Learning</span>
+
+<p>• Web Development Internship - Internpe</p>
+<p>• Deloitte Data Analytics Job Simulation</p>
+<p>• Data Analytics Essentials - Cisco Networking Academy</p>
+<p>• Python 101 for Data Science - IBM</p>
+<p>• Data Visualisation - Tata through Forage</p>
+<p>• AI and ML Workshop - IBM</p>
+<p>• Smart India Hackathon 2024</p>
+<p>• Web Development Workshop - Eswecha</p>
+
 </div>
 </section>
 
-<section class="projects" id="projects">
-<div class="subtitle">My Academic Work</div>
-<h2>Featured <span>Projects</span></h2>
+<!-- CONTACT -->
 
-<div class="card-container">
+<section id="contact">
+
+<h2 class="title">Contact <span>Me</span></h2>
+
+<p class="subtitle">Get In Touch</p>
 
 <div class="card">
-<h3 class="project-title">
-Lifestyle Impact Assessment of Fast-Food Consumption Patterns
-</h3>
-<p>
-Developed a Python-based predictive analytics system
-to analyse dietary and lifestyle patterns and assess
-their impact on health outcomes. Performed data
-preprocessing, exploratory data analysis and
-visualization. Implemented classification algorithms
-and a Stacking Ensemble model to predict health categories.
-</p>
+
+<p><strong>Email:</strong>
+vogilishettysmitha@gmail.com</p>
+
+<p><strong>Phone:</strong>
++91 90009 35671</p>
+
+<p><strong>Location:</strong>
+Warangal, Telangana, India</p>
+
 <br>
-<strong>Technologies:</strong>
-<p>Python, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn</p>
-</div>
 
-<div class="card">
-<h3 class="project-title">
-Cross-Cultural Labour Market Demand Analytics and
-Hierarchical Job Domain Mapping
-</h3>
-<p>
-Developed an NLP-based system to analyse recruitment
-data and job postings, classify job domains and predict
-career levels. Used text preprocessing, CamemBERT-based
-feature extraction and a Greedy Tree model for
-automated job classification.
-</p>
-<br>
-<strong>Technologies:</strong>
-<p>Python, NLP, CamemBERT, Greedy Tree, GPC, MNB,
-KNN, Tkinter, LMDB</p>
-</div>
+<a href="mailto:vogilishettysmitha@gmail.com"
+class="btn primary">Email Me</a>
+
+<a href="https://www.linkedin.com/in/vogilishetty-smitha-2b380534a/"
+target="_blank" class="btn">LinkedIn Profile</a>
+
+<a href="https://github.com/smitha0905"
+target="_blank" class="btn">GitHub Profile</a>
 
 </div>
 </section>
 
-<section class="certifications" id="certifications">
-<div class="subtitle">Continuous Learning</div>
-<h2>Certifications & <span>Workshops</span></h2>
-
-<div class="card">
-<ul>
-<li>Web Development Internship - Internpe</li>
-<li>Deloitte Data Analytics Job Simulation</li>
-<li>Data Analytics Essentials - Cisco Networking Academy</li>
-<li>Python 101 for Data Science - IBM</li>
-<li>Data Visualisation - Tata through Forage</li>
-<li>AI and ML Workshop - IBM</li>
-<li>Smart India Hackathon 2024</li>
-<li>Web Development Workshop - Eswecha</li>
-</ul>
-</div>
-<section class="contact" id="contact">
-    <div class="subtitle">Get In Touch</div>
-    <h2>Contact <span>Me</span></h2>
-
-    <div class="card">
-        <p><strong>Email:</strong>
-            <a href="mailto:vogilishettysmitha@gmail.com">
-                vogilishettysmitha@gmail.com
-            </a>
-        </p>
-
-        <p><strong>Phone:</strong>
-            <a href="tel:+919000935671">
-                +91 90009 35671
-            </a>
-        </p>
-
-        <p><strong>Location:</strong>
-            Warangal, Telangana, India
-        </p>
-     <a href="https://www.linkedin.com/in/vogilishetty-smitha-2b380534a/"
-      target="_blank"
-      rel="noopener noreferrer">
-          Visit My LinkedIn Profile
-      </a>    
-    <a href="https://github.com/Smitha0905"
-       class="contact-btn"
-       target="_blank"
-       rel="noopener noreferrer">
-        Visit My GitHub
-    </a>
-</div>
-    </p>
-    </div>
-</section>
 <footer>
-<p>© 2026 Smitha Vogilishetty. All Rights Reserved.</p>
-<p>Personal Portfolio Website</p>
+<p>
+© <span id="year"></span> Smitha Vogilishetty.
+All Rights Reserved.
+</p>
 </footer>
+
+<script>
+document.getElementById("year").textContent =
+new Date().getFullYear();
+</script>
 
 </body>
 </html>
